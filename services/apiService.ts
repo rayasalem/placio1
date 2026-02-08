@@ -62,18 +62,18 @@ let usersDB: User[] = [
 ];
 
 let productsDB: Product[] = [
-  { id: 'p1', tenantId: 'T-GADGET', userId: 'user-001', name: 'UltraFlow Pro Laptop', description: 'Next-gen silicon chip with 32GB RAM.', price: 1299, category: 'Electronics', image: 'https://picsum.photos/600/400?random=11', status: 'Approved', views: 450, sales: 25 },
-  { id: 'p2', tenantId: 'T-GADGET', userId: 'user-001', name: 'SonicBuds v2', description: 'Immersive sound with 50h battery.', price: 199, category: 'Electronics', image: 'https://picsum.photos/600/400?random=12', status: 'Approved', views: 890, sales: 110 },
-  { id: 'p3', tenantId: 'T-GADGET', userId: 'user-001', name: 'Nano Tablet Air', description: 'Thinnest tablet on the market.', price: 499, category: 'Electronics', image: 'https://picsum.photos/600/400?random=13', status: 'Pending', views: 0, sales: 0 },
-  { id: 'p4', tenantId: 'T-VELVET', userId: 'user-002', name: 'Midnight Silk Scarf', description: 'Hand-woven pure silk.', price: 85, category: 'Fashion', image: 'https://picsum.photos/600/400?random=21', status: 'Approved', views: 320, sales: 45 },
-  { id: 'p5', tenantId: 'T-VELVET', userId: 'user-002', name: 'Sustainable Trench Coat', description: 'Eco-friendly recycled materials.', price: 210, category: 'Fashion', image: 'https://picsum.photos/600/400?random=22', status: 'Approved', views: 560, sales: 88 },
-  { id: 'p6', tenantId: 'T-VELVET', userId: 'user-002', name: 'Velvet Clutch Bag', description: 'Minimalist evening bag.', price: 145, category: 'Fashion', image: 'https://picsum.photos/600/400?random=23', status: 'Pending', views: 10, sales: 0 },
-  { id: 'p7', tenantId: 'T-ARTISAN', userId: 'user-003', name: 'Organic Mountain Honey', description: 'Pure, raw mountain honey.', price: 35, category: 'Food', image: 'https://picsum.photos/600/400?random=31', status: 'Approved', views: 150, sales: 30 },
-  { id: 'p8', tenantId: 'T-ARTISAN', userId: 'user-003', name: 'Gourmet Saffron Box', description: 'Grade A Persian saffron.', price: 120, category: 'Food', image: 'https://picsum.photos/600/400?random=32', status: 'Approved', views: 95, sales: 8 },
-  { id: 'p9', tenantId: 'T-ARTISAN', userId: 'user-003', name: 'Dark Truffle Cookies', description: 'Rich dark chocolate cookies.', price: 15, category: 'Food', image: 'https://picsum.photos/600/400?random=33', status: 'Pending', views: 200, sales: 0 },
-  { id: 'p10', tenantId: 'T-GADGET', userId: 'user-001', name: 'VR Horizon Pro', description: 'Immersive VR headset.', price: 599, category: 'Electronics', image: 'https://picsum.photos/600/400?random=44', status: 'Approved', views: 120, sales: 5 },
-  { id: 'p11', tenantId: 'T-VELVET', userId: 'user-002', name: 'Leather Explorer Boots', description: 'Rugged yet elegant boots.', price: 180, category: 'Fashion', image: 'https://picsum.photos/600/400?random=45', status: 'Approved', views: 240, sales: 12 },
-  { id: 'p12', tenantId: 'T-ARTISAN', userId: 'user-003', name: 'Date & Nut Power Bar', description: 'Healthy snack pack.', price: 12, category: 'Food', image: 'https://picsum.photos/600/400?random=46', status: 'Approved', views: 300, sales: 50 }
+  { id: 'p1', tenantId: 'T-GADGET', userId: 'user-001', name: 'UltraFlow Pro Laptop', description: 'Next-gen silicon chip with 32GB RAM.', price: 1299, category: 'Electronics', image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&q=80&w=600', status: 'Approved', views: 450, sales: 25 },
+  { id: 'p2', tenantId: 'T-GADGET', userId: 'user-001', name: 'SonicBuds v2', description: 'Immersive sound with 50h battery.', price: 199, category: 'Electronics', image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=600', status: 'Approved', views: 890, sales: 110 },
+  { id: 'p3', tenantId: 'T-GADGET', userId: 'user-001', name: 'Mechanical Keyboard', description: 'RGB mechanical switch for pro typing.', price: 149, category: 'Electronics', image: 'https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&q=80&w=600', status: 'Pending', views: 0, sales: 0 },
+  { id: 'p4', tenantId: 'T-VELVET', userId: 'user-002', name: 'Minimalist Desk Lamp', description: 'Sleek lighting for your modern office.', price: 89, category: 'Home', image: 'https://images.unsplash.com/photo-1534073828943-f801091bb18c?auto=format&fit=crop&q=80&w=600', status: 'Approved', views: 320, sales: 45 },
+  { id: 'p5', tenantId: 'T-VELVET', userId: 'user-002', name: 'Sustainable Trench Coat', description: 'Eco-friendly recycled materials.', price: 210, category: 'Fashion', image: 'https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&q=80&w=600', status: 'Approved', views: 560, sales: 88 },
+  { id: 'p6', tenantId: 'T-VELVET', userId: 'user-002', name: 'Leather Explorer Boots', description: 'Rugged yet elegant boots.', price: 180, category: 'Fashion', image: 'https://images.unsplash.com/photo-1520639889313-7272a74b1c73?auto=format&fit=crop&q=80&w=600', status: 'Pending', views: 10, sales: 0 },
+  { id: 'p7', tenantId: 'T-ARTISAN', userId: 'user-003', name: 'Organic Arabica Coffee', description: 'Freshly roasted ethically sourced beans.', price: 24, category: 'Food', image: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&q=80&w=600', status: 'Approved', views: 150, sales: 30 },
+  { id: 'p8', tenantId: 'T-ARTISAN', userId: 'user-003', name: 'Premium Matcha Set', description: 'Traditional Japanese tea preparation kit.', price: 45, category: 'Food', image: 'https://images.unsplash.com/photo-1582793988951-9aed5509eb97?auto=format&fit=crop&q=80&w=600', status: 'Approved', views: 95, sales: 8 },
+  { id: 'p9', tenantId: 'T-ARTISAN', userId: 'user-003', name: 'Pure Mountain Honey', description: 'Raw unfiltered mountain honey.', price: 30, category: 'Food', image: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&q=80&w=600', status: 'Pending', views: 200, sales: 0 },
+  { id: 'p10', tenantId: 'T-GADGET', userId: 'user-001', name: 'Compact Digital Camera', description: 'High resolution sensor in a small body.', price: 549, category: 'Electronics', image: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=600', status: 'Approved', views: 120, sales: 5 },
+  { id: 'p11', tenantId: 'T-VELVET', userId: 'user-002', name: 'Velvet Clutch Bag', description: 'Minimalist evening bag for special events.', price: 145, category: 'Fashion', image: 'https://images.unsplash.com/photo-1566150905458-1bf1fd113f0d?auto=format&fit=crop&q=80&w=600', status: 'Approved', views: 240, sales: 12 },
+  { id: 'p12', tenantId: 'T-ARTISAN', userId: 'user-003', name: 'Artisanal Sourdough', description: 'Naturally leavened crusty bread.', price: 12, category: 'Food', image: 'https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&q=80&w=600', status: 'Approved', views: 300, sales: 50 }
 ];
 
 let adminLogs: AdminLog[] = [
@@ -121,7 +121,6 @@ class ApiService {
   }
 
   // --- Generic Methods (Routes simulation) ---
-  // Fix: Explicitly set return type to Promise<any> to bypass restrictive union inference
   async get(endpoint: string): Promise<any> {
     await this.simulateLatency();
     if (endpoint === '/admin/users') {
@@ -144,7 +143,6 @@ class ApiService {
     return [];
   }
 
-  // Fix: Explicitly set return type to Promise<any> for consistent simulation behavior
   async post(endpoint: string, data: any): Promise<any> {
     await this.simulateLatency();
     if (endpoint === '/products') {
@@ -164,7 +162,6 @@ class ApiService {
     return data;
   }
 
-  // Fix: Explicitly set return type to Promise<any> for consistent simulation behavior
   async put(endpoint: string, data: any): Promise<any> {
     await this.simulateLatency();
     if (endpoint.startsWith('/products/')) {
@@ -176,11 +173,9 @@ class ApiService {
     return data;
   }
 
-  // Fix: Explicitly set return type to Promise<any> for consistent simulation behavior
   async patch(endpoint: string, data: any): Promise<any> {
     await this.simulateLatency();
     if (endpoint.includes('/status')) {
-      // Toggle product or user status
       if (endpoint.includes('/products/')) {
          const id = endpoint.split('/')[2];
          const idx = productsDB.findIndex(p => p.id === id);
@@ -197,7 +192,6 @@ class ApiService {
     return data;
   }
 
-  // Fix: Explicitly set return type to Promise<any> for consistent simulation behavior
   async delete(endpoint: string): Promise<any> {
     await this.simulateLatency();
     if (endpoint.startsWith('/products/')) {
